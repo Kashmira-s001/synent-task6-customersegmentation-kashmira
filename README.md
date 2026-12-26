@@ -1,5 +1,9 @@
 # Customer Segmentation Using K-Means Clustering
 
+**Demo video:** [add your video link here]
+
+![Customer segments](images/customer_segments.png)
+
 ## 1. Project Overview
 
 This project applies **K-Means clustering**, an unsupervised machine learning algorithm, to segment mall customers based on their annual income and spending behaviour.
@@ -62,6 +66,8 @@ Four evaluation metrics were used to assess clustering quality.
 
 K = 5 was selected based on the combined evaluation results, particularly the highest Silhouette Score and lowest Davies-Bouldin Index among the tested values, along with the interpretability of the resulting customer segments.
 
+![Choosing the number of clusters](images/model_selection.png)
+
 ## 7. Customer Segmentation Results
 
 The model identified five customer segments.
@@ -73,6 +79,8 @@ The model identified five customer segments.
 | 2 | 22 | 11.0% | Low income, high spending |
 | 3 | 35 | 17.5% | High income, low spending |
 | 4 | 23 | 11.5% | Low income, low spending |
+
+![Customers per cluster](images/cluster_sizes.png)
 
 ### Key Findings
 
@@ -128,6 +136,8 @@ Customer-Segmentation/
 │   ├── mall_customers_with_clusters.csv
 │   ├── cluster_profile.csv
 │   └── model_selection_metrics.csv
+│
+├── images/
 │
 ├── README.md
 └── requirements.txt
